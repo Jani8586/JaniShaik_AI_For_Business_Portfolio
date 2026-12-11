@@ -11,12 +11,12 @@ Along the way, I got much better at the everyday work behind a good model: clean
 ## AI Statement <br>
 I used generative AI as a study helper and coding tool while working on these projects. Whenever I got stuck on a coding error, needed a simpler explanation of how a model works, or wanted ideas for organizing my workflow, AI helped me get unstuck and learn faster. I ran, checked, and wrote all the final code, tests, and takeaways myself to make sure everything was accurate and matched what the assignments asked for.<br>
 ## Projects completed in this course:<br>
-Project 1 Chapter 1: Machine Learning Review<br>
-Project 2 Chapter 3: Classification<br>
-Project 3 Chapter 5: Support Vector Machines<br>
-Project 4 Chapter 6: Decision Trees<br>
-Project 5 Chapter 8: Dimensionality Reduction<br>
-Project 6 Chapter 10: Artificial Neural Networks<br>
-Project 7 Chapter 16: Natural Language Processing<br>
+- Project 1 Chapter 1: Machine Learning Review<br>
+- Project 2 Chapter 3: Classification<br>
+- Project 3 Chapter 5: Support Vector Machines<br>
+- Project 4 Chapter 6: Decision Trees<br>
+- Project 5 Chapter 8: Dimensionality Reduction<br>
+- Project 6 Chapter 10: Artificial Neural Networks<br>
+- Project 7 Chapter 16: Natural Language Processing<br>
 ## Link to the Project Notebooks:<br> 
-https://drive.google.com/drive/folders/1VqyzbCAlKxmeML3v30WrLBUnonAqvOiF?usp=drive_link
+[https://drive.google.com/drive/folders/1VqyzbCAlKxmeML3v30WrLBUnonAqvOiF?usp=drive_link]
